@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+This is Saisanjay SS, a student pursuing the Bachelors Degree on Computer Science.
+I'm currently learning DSA
 <!--
 **SAISANJAY-SS/SAISANJAY-SS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
